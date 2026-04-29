@@ -1,0 +1,25 @@
+stocktrack-ai-brain/
+├── README.md                          ← Master guide (already updated)
+├── CLAUDE.md
+├── SKILL.md
+├── assets_branding/                   ← Branding fully integrated
+│   ├── README.md
+│   ├── branding_guidelines.md
+│   ├── color_palette.md
+│   ├── logo_usage.md
+│   ├── typography.md
+│   ├── ui_kits/
+│   ├── fonts/
+│   ├── colors_and_type.css
+│   └── preview/
+├── company/
+├── products/
+├── sponsorship_model/
+├── compliance_legal/
+├── templates/                         ← NEW: Fully built
+│   ├── README.md
+│   ├── proposal_templates/
+│   ├── email_templates/
+│   ├── report_templates/
+│   └── follow_up_templates/
+└── (other folders: processes_workflows, etc.)
